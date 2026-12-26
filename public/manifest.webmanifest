@@ -1,0 +1,10 @@
+{
+  "name": "Sysol Gesture Arcade",
+  "short_name": "Sysol",
+  "description": "Touch-free games by GenTech, played with your hands or a Meta Quest.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#0a0d14",
+  "theme_color": "#0a0d14",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

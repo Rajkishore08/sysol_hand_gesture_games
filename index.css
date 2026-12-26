@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+#root {
+  height: 100vh;
+  height: 100dvh; /* excludes mobile browser bars */
+}
+body {
+  margin: 0;
+  background-color: #0a0d14; /* Sysol ink */
+  color: #e3e3e3;
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  font-family: 'Roboto', system-ui, sans-serif;
+}
+
+/* Interface size follows the screen: smaller on phones held sideways, larger on expo TVs. */
+@media (max-height: 480px) {
+  html { font-size: 13px; }
+}
+@media (min-width: 1800px) and (min-height: 900px) {
+  html { font-size: 20px; }
+}
+@media (min-width: 2400px) and (min-height: 1200px) {
+  html { font-size: 26px; }
+}
+@media (min-width: 3400px) and (min-height: 1700px) {
+  html { font-size: 38px; }
+}
+
+@keyframes sysolPop {
+  0% { transform: scale(0.4); opacity: 0; }
+  30% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.85; }
+}
+.animate-ping-once { animation: sysolPop 0.9s ease-out both; }
+
+/* Mirrored for a natural feel. The video itself is hidden; games draw it to the canvas. */
+canvas { transform: scaleX(-1); }
+/* Kept off-screen instead of display:none, which stops playback on iPhones. */
+video {
+  display: block !important;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

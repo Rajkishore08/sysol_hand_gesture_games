@@ -1,0 +1,8 @@
+{
+  "name": "Sysol Gesture Arcade",
+  "description": "Sysol Gesture Arcade by GenTech: seven webcam AR games controlled with hand gestures, with Gemini as an AI coach.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
